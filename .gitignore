@@ -1,0 +1,6 @@
+work/
+配布用/
+__pycache__/
+*.pyc
+*.tmp
+translation/ja_part*.tsv
