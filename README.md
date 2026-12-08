@@ -1,6 +1,6 @@
 # LEGO Indiana Jones: The Original Adventures 日本語化パッチ（非公式）
 
-PC 版（Amazon Games 版で確認）のメニュー・ヒントなどを日本語で表示する非公式パッチです。
+PC 版「LEGO Indiana Jones: The Original Adventures」（Amazon Games 版）のメニュー・ヒントなどを日本語で表示する非公式パッチです。
 配布用の zip は [Releases](../../releases) から入手できます（使い方は zip 内の README.txt）。
 このリポジトリにはゲーム本体のファイルや英語原文は含まれていません。
 
