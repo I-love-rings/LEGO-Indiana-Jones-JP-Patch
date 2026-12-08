@@ -1,7 +1,7 @@
 LEGO Indiana Jones: The Original Adventures 日本語化パッチ（非公式）
 =====================================================================
 
-PC 版「LEGO® Indiana Jones™: The Original Adventures」のメニューやヒントなどを日本語で表示する
+PC 版「LEGO® Indiana Jones™: The Original Adventures」（Amazon Games 版）のメニューやヒントなどを日本語で表示する
 非公式パッチです。Amazon Games 版で動作を確認しています（Steam 版などには対応していません）。
 
 日本語の Windows でタイトル画面などが □ だらけ（文字化け）になる問題もあわせて直します。
