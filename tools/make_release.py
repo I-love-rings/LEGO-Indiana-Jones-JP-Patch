@@ -94,7 +94,7 @@ def main():
     if r.returncode != 0:
         sys.exit(r.stdout.decode('cp932', 'replace') + r.stderr.decode('cp932', 'replace'))
 
-    with open(os.path.join(out, 'アンインストール.bat'), 'w', encoding='cp932', newline='\r\n') as f:
+    with open(os.path.join(out, 'アンインストール.bat'), 'w', encoding='cp932', newline='') as f:
         f.write('@echo off\r\n"%~dp0' + EXE_NAME + '" /u\r\n')
     shutil.copy(os.path.join(ROOT, 'docs', 'README_dist.txt'), os.path.join(out, 'README.txt'))
     shutil.copy(os.path.join(ROOT, 'LICENSE'), os.path.join(out, 'LICENSE.txt'))
